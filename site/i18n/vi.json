@@ -561,5 +561,51 @@
   "share_js_chapters_lines": "Chương và đối thoại",
   "share_js_show_src": "Hiện nguyên văn",
   "share_js_expand_all": "Mở toàn bộ đối thoại",
-  "share_js_collapse_all": "Đóng tất cả"
+  "share_js_collapse_all": "Đóng tất cả",
+  "privacy_title": "Chính sách bảo mật · Cicada",
+  "privacy_desc": "Cicada không thu thập thông tin cá nhân, bản ghi cuộc họp chỉ lưu trên thiết bị của chính bạn. Trang này nói rõ âm thanh và văn bản sẽ đi qua những dịch vụ nào.",
+  "privacy_h1": "Chính sách bảo mật",
+  "privacy_lead": "Cicada không có tài khoản, không thống kê, không quảng cáo. Bản ghi cuộc họp chỉ lưu trên thiết bị của chính bạn.",
+  "privacy_items": [
+    [
+      "Âm thanh",
+      "Trên Mac dùng chip Apple, iPhone và iPad, âm thanh được chuyển thành văn bản ngay trên thiết bị và không rời khỏi thiết bị. Trên Mac Intel, Windows, Linux và Android, hoặc khi bạn giao việc nhận dạng giọng nói cho một dịch vụ AI trong Cài đặt, âm thanh sẽ được gửi theo từng đoạn ngắn tới dịch vụ AI bạn đã chọn để nhận dạng. Khi phiên dịch đồng thời, những câu bạn nói trong lúc giữ phím nói sẽ được gửi tới dịch vụ AI để dịch và đọc lên."
+    ],
+    [
+      "Văn bản",
+      "Văn bản đã nhận dạng được gửi tới dịch vụ dịch để tạo phụ đề: không có key thì là Google Dịch, có key thì là dịch vụ AI bạn đã chọn (Ling, OpenRouter, ZenMux hoặc dịch vụ của chính bạn). Biên bản cũng do dịch vụ AI bạn chọn tạo ra. Các dịch vụ này xử lý nội dung nhận được theo chính sách bảo mật của riêng chúng."
+    ],
+    [
+      "Bản ghi cuộc họp và bản ghi âm",
+      "Bản chép lời, biên bản và bản ghi âm chỉ lưu trên thiết bị của bạn, hoặc trong thư mục bạn đã chọn. Chúng tôi không nhận được, cũng không xem được chúng."
+    ],
+    [
+      "Key AI",
+      "Key bạn nhập chỉ lưu trên thiết bị, trong một tệp chỉ Cicada đọc được, và chỉ dùng để gọi dịch vụ AI tương ứng. Key không bao giờ được gửi cho chúng tôi, cũng không ghi vào nhật ký hay tệp xuất ra."
+    ],
+    [
+      "Âm thanh trong điện thoại (iPhone, iPad)",
+      "Khi nghe ứng dụng khác qua phát sóng màn hình, tiện ích mở rộng của Cicada chỉ chuyển âm thanh các ứng dụng đó phát ra cho Cicada, và toàn bộ ở lại trong điện thoại. Hình ảnh màn hình không được lưu, cũng không gửi đi đâu."
+    ],
+    [
+      "Chia sẻ cuộc họp",
+      "Chỉ khi bạn chủ động chia sẻ, nội dung cuộc họp mới được tải lên cicada.indaloop.app để tạo một liên kết. Khi liên kết hết hạn hoặc bạn tắt đi, nội dung sẽ bị xóa. Để chống lạm dụng, nội dung tải lên được kiểm tra tự động."
+    ],
+    [
+      "Kiểm tra cập nhật",
+      "Các bản Mac, Windows, Linux và Android kiểm tra phiên bản mới từ GitHub."
+    ],
+    [
+      "Liên hệ",
+      "Có thắc mắc, hãy gửi email tới hello@wqu.guru."
+    ]
+  ],
+  "privacy_updated": "Cập nhật ngày 29 tháng 11 năm 2026",
+  "f_privacy": "Chính sách bảo mật",
+  "dl_ios": "Cài qua TestFlight",
+  "dlp_ios_sys": "iOS / iPadOS 26 trở lên",
+  "dlp_ios_btn": "Cài qua TestFlight",
+  "dlp_ios_note": "Bản thử nghiệm công khai. Nhận dạng ngay trên điện thoại nên không cần key vẫn có phụ đề; nghe được phòng họp, và nghe được các ứng dụng khác như X Space qua phát sóng màn hình.",
+  "ios_head": "Chạy ngay trên chiếc iPhone này",
+  "ios_text": "Bản thử nghiệm công khai: nghe phòng họp, hoặc nghe X Space, video qua phát sóng màn hình; phiên dịch trực tiếp mặt đối mặt, nhập bản ghi âm. Cần iOS 26 trở lên và cài trước ứng dụng TestFlight của Apple."
 }

@@ -1658,3 +1658,26 @@
 /* iOS: playback */
 "播放进度" = "Vị trí phát";
 "本场 %lld / %lld" = "Cuộc họp này %lld / %lld";
+
+/* iOS: phone's sound */
+"正在听手机里的声音…" = "Đang nghe âm thanh trong điện thoại…";
+"手机里的声音" = "Âm thanh trong điện thoại";
+"手机里的声音 · %@" = "Âm thanh trong điện thoại · %@";
+"X Space、播客、视频 · 听不到你自己说的话" = "X Space, podcast, video · Không nghe được giọng của chính bạn";
+"别的 app 里的声音，选“手机里的声音”" = "Âm thanh trong ứng dụng khác, hãy chọn “Âm thanh trong điện thoại”";
+"别的 app 在用麦克风" = "Ứng dụng khác đang dùng micrô";
+"可以改听手机放出来的声音，接着出字幕。" = "Có thể chuyển sang nghe âm thanh điện thoại phát ra, phụ đề vẫn tiếp tục.";
+"比如 X Space、电话" = "Ví dụ như X Space, cuộc gọi";
+"改听手机里的声音" = "Chuyển sang nghe âm thanh trong điện thoại";
+"等它结束再听" = "Chờ nó kết thúc rồi nghe";
+"听不到你自己说的话" = "Không nghe được giọng của chính bạn";
+"点“开始直播”后开始听" = "Nhấn “Bắt đầu phát sóng” để bắt đầu nghe";
+"顶部亮红色就是在听" = "Phía trên sáng màu đỏ là đang nghe";
+"打开直播" = "Mở phát sóng";
+"没录到声音" = "Không thu được âm thanh";
+"有些通话 app 不让别人录它的声音" = "Một số ứng dụng gọi điện không cho ghi lại âm thanh của chúng";
+"换一台手机或电脑放在旁边，用“会议室”听。" = "Đặt một chiếc điện thoại hoặc máy tính khác ở bên cạnh, dùng “Phòng họp” để nghe.";
+"接着等" = "Tiếp tục chờ";
+"听不到你自己说的话 · 顶部红色结束后消失" = "Không nghe được giọng của chính bạn · Màu đỏ phía trên biến mất khi kết thúc";
+"先在知了里点开始听" = "Hãy bắt đầu nghe trong Cicada trước";
+"知了已结束收听" = "Cicada đã dừng nghe";
