@@ -563,8 +563,10 @@
 "%@（原文）" = "%@ (nguyên văn)";
 "会议已结束，正在整理完整版纪要…" = "Cuộc họp đã kết thúc; đang soạn biên bản đầy đủ…";
 "会议已结束，文字记录已保存" = "Cuộc họp đã kết thúc; bản chép lời đã được lưu";
+"会议已结束，速记版纪要已保存" = "Cuộc họp đã kết thúc; biên bản nháp đã được lưu";
 "会议已结束，完整版纪要已整理好 · " = "Cuộc họp đã kết thúc; biên bản đầy đủ đã sẵn sàng · ";
 "现在没有在记录" = "Hiện không đang ghi";
+"整理完整版" = "Soạn bản đầy đủ";
 "改用 %@ 重新整理" = "Viết lại bằng %@";
 "改用%@重新整理" = "Viết lại bằng %@";
 "在会议记录中查看" = "Xem trong Cuộc họp";
@@ -1111,7 +1113,9 @@
 "准备中" = "Đang chuẩn bị";
 "显示原文件" = "Hiện tệp gốc";
 "在 Finder 中显示" = "Hiện trong Finder";
+"重新整理纪要" = "Soạn lại biên bản";
 "恢复自动标题" = "Khôi phục tiêu đề tự động";
+"复制记录 ID" = "Sao chép ID bản ghi";
 "删除" = "Xóa";
 "正在听，说话的内容会出现在这里" = "Đang nghe; nội dung được nói sẽ hiện ở đây";
 "转出的文字会陆续出现在这里" = "Bản chép lời sẽ dần hiện ở đây khi được tạo";
@@ -1141,6 +1145,8 @@
 "翻译中…" = "Đang dịch…";
 "从这里播放" = "Phát từ đây";
 "回到正在播放" = "Quay lại chỗ đang phát";
+"正在整理完整版纪要…" = "Đang soạn biên bản đầy đủ…";
+"速记版纪要 · 完整版还没生成" = "Biên bản nháp · bản đầy đủ chưa được tạo";
 "正在整理纪要…" = "Đang viết biên bản…";
 "纪要会在会议进行中自动生成" = "Biên bản được viết trong lúc cuộc họp diễn ra";
 "用 %@ 整理出总结、议题、结论和人名，约半分钟。" = "Dùng %@ để sắp xếp tóm tắt, chủ đề, kết luận và tên người, trong ~30 giây.";
